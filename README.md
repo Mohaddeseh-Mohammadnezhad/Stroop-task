@@ -1,18 +1,17 @@
 # Stroop Task
 
-A computerized implementation of the classic color–word interference paradigm using PsychoPy.
+An independently developed computerized Stroop task, completed as part of Experimental Psychology coursework at the University of Tehran (2023).
 
 ## Overview
 
-The Stroop task is designed to examine cognitive interference, selective attention, and inhibitory control by presenting color-related stimuli.
+Implementation of the classic color–word interference paradigm to explore selective attention, cognitive interference, and inhibitory control.
 
 ## Software
 
-- PsychoPy
+- PsychoPy Builder
 
-## Research Context
+## Academic Context
 
-- Cognitive control
-- Selective attention
-- Executive functions
-- Cognitive interference
+- Bachelor's degree in Psychology
+- University of Tehran
+- Experimental Psychology coursework (2023)
