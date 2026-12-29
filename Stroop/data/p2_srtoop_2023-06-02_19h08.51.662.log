@@ -1,0 +1,33 @@
+13.2948 	WARNING 	User requested fullscreen with size [1024  768], but screen is actually [1366, 768]. Using actual size
+15.6757 	WARNING 	Couldn't measure a consistent frame rate!
+  - Is your graphics card set to sync to vertical blank?
+  - Are you running other processes on your computer?
+
+15.6761 	EXP 	Created window1 = Window(allowGUI=True, allowStencil=False, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x0000021A87C96C10>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x0000021A87C96BB0>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0, 0, 0]), colorSpace='rgb', depthBits=8, fullscr=<method-wrapper '__getattribute__' of attributeSetter object at 0x0000021A87C968E0>, gamma=None, gammaErrorPolicy='raise', lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x0000021A897C2D30>, multiSample=False, name='window1', numSamples=2, pos=(0, 0), screen=0, size=array([1366,  768]), stencilBits=0, stereo=False, units='height', useFBO=True, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+15.6762 	EXP 	window1: mouseVisible = True
+15.6763 	EXP 	window1: backgroundImage = ''
+15.6763 	EXP 	window1: backgroundFit = 'none'
+15.6764 	EXP 	window1: mouseVisible = False
+15.6764 	EXP 	window1: Attempting to measure frame rate of screen (0) ...
+15.6764 	EXP 	window1: recordFrameIntervals = False
+15.8384 	EXP 	window1: recordFrameIntervals = True
+15.9086 	WARNING 	t of last frame was 20.27ms (=1/49)
+15.9586 	WARNING 	t of last frame was 20.24ms (=1/49)
+16.0086 	WARNING 	t of last frame was 20.26ms (=1/49)
+16.0586 	WARNING 	t of last frame was 20.26ms (=1/49)
+16.1086 	WARNING 	Multiple dropped frames have occurred - I'll stop bothering you about them!
+17.5089 	WARNING 	Couldn't measure a consistent frame rate!
+  - Is your graphics card set to sync to vertical blank?
+  - Are you running other processes on your computer?
+
+21.8435 	EXP 	Created welcame_image = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, flipHoriz=False, flipVert=False, image='20230602_185348.jpg', interpolate=True, mask=None, maskParams=None, name='welcame_image', opacity=1.0, ori=0.0, pos=array([0., 0.]), size=array([1.  , 1.45]), texRes=128.0, units='height', win=Window(...))
+22.1069 	EXP 	Created flower = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, flipHoriz=False, flipVert=False, image='C:/Users/elnaz/Desktop/stroop/flower.jpg', interpolate=True, mask=None, maskParams=None, name='flower', opacity=1.0, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+22.2052 	EXP 	welcame_image: autoDraw = True
+26.5077 	EXP 	Created sequence: random, trialTypes=1, nReps=1, seed=None
+26.5079 	EXP 	New trial (rep=0, index=0): None
+26.5575 	DATA 	Keypress: space
+26.5722 	EXP 	welcame_image: autoDraw = False
+26.5722 	EXP 	flower: autoDraw = True
+30.3905 	DATA 	Keypress: space
+31.5761 	EXP 	flower: autoDraw = False
+31.7469 	EXP 	window1: mouseVisible = True
