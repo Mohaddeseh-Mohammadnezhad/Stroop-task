@@ -1,0 +1,25 @@
+12.5867 	WARNING 	User requested fullscreen with size [1024  768], but screen is actually [1366, 768]. Using actual size
+14.9621 	WARNING 	Couldn't measure a consistent frame rate!
+  - Is your graphics card set to sync to vertical blank?
+  - Are you running other processes on your computer?
+
+14.9624 	EXP 	Created window1 = Window(allowGUI=True, allowStencil=False, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x0000023954783A00>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x00000239547839A0>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0, 0, 0]), colorSpace='rgb', depthBits=8, fullscr=<method-wrapper '__getattribute__' of attributeSetter object at 0x00000239547836D0>, gamma=None, gammaErrorPolicy='raise', lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x0000023955CB7A00>, multiSample=False, name='window1', numSamples=2, pos=(0, 0), screen=0, size=array([1366,  768]), stencilBits=0, stereo=False, units='height', useFBO=True, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+14.9626 	EXP 	window1: mouseVisible = True
+14.9626 	EXP 	window1: backgroundImage = ''
+14.9626 	EXP 	window1: backgroundFit = 'none'
+14.9627 	EXP 	window1: mouseVisible = False
+14.9627 	EXP 	window1: Attempting to measure frame rate of screen (0) ...
+14.9627 	EXP 	window1: recordFrameIntervals = False
+15.1288 	EXP 	window1: recordFrameIntervals = True
+15.1620 	WARNING 	t of last frame was 20.30ms (=1/49)
+15.2120 	WARNING 	t of last frame was 20.26ms (=1/49)
+15.2620 	WARNING 	t of last frame was 20.31ms (=1/49)
+15.3120 	WARNING 	t of last frame was 20.27ms (=1/49)
+15.3620 	WARNING 	Multiple dropped frames have occurred - I'll stop bothering you about them!
+16.7919 	WARNING 	Couldn't measure a consistent frame rate!
+  - Is your graphics card set to sync to vertical blank?
+  - Are you running other processes on your computer?
+
+20.1345 	EXP 	Created welcame_image = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, flipHoriz=False, flipVert=False, image='Picsart_23-06-02_22-27-41-207.jpg', interpolate=True, mask=None, maskParams=None, name='welcame_image', opacity=1.0, ori=0.0, pos=array([0., 0.]), size=array([1.  , 1.45]), texRes=128.0, units='height', win=Window(...))
+20.1367 	DEPRECATION 	Couldn't find image Picsart_23-06-02_20-46-18-349.jpg; check path? (tried: C:\Users\elnaz\Desktop\stroop\Picsart_23-06-02_20-46-18-349.jpg)
+20.3048 	EXP 	window1: mouseVisible = True

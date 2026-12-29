@@ -1,0 +1,24 @@
+17.4780 	WARNING 	User requested fullscreen with size [1024  768], but screen is actually [1366, 768]. Using actual size
+19.8666 	WARNING 	Couldn't measure a consistent frame rate!
+  - Is your graphics card set to sync to vertical blank?
+  - Are you running other processes on your computer?
+
+19.8670 	EXP 	Created window1 = Window(allowGUI=True, allowStencil=False, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x000001A753325610>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x000001A7533255B0>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0, 0, 0]), colorSpace='rgb', depthBits=8, fullscr=<method-wrapper '__getattribute__' of attributeSetter object at 0x000001A7533252E0>, gamma=None, gammaErrorPolicy='raise', lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x000001A754AD76D0>, multiSample=False, name='window1', numSamples=2, pos=(0, 0), screen=0, size=array([1366,  768]), stencilBits=0, stereo=False, units='height', useFBO=True, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+19.8671 	EXP 	window1: mouseVisible = True
+19.8671 	EXP 	window1: backgroundImage = ''
+19.8671 	EXP 	window1: backgroundFit = 'none'
+19.8673 	EXP 	window1: mouseVisible = False
+19.8673 	EXP 	window1: Attempting to measure frame rate of screen (0) ...
+19.8673 	EXP 	window1: recordFrameIntervals = False
+20.0333 	EXP 	window1: recordFrameIntervals = True
+20.0664 	WARNING 	t of last frame was 20.28ms (=1/49)
+20.1164 	WARNING 	t of last frame was 20.27ms (=1/49)
+20.1664 	WARNING 	t of last frame was 20.23ms (=1/49)
+20.2164 	WARNING 	t of last frame was 20.29ms (=1/49)
+20.2664 	WARNING 	Multiple dropped frames have occurred - I'll stop bothering you about them!
+21.6963 	WARNING 	Couldn't measure a consistent frame rate!
+  - Is your graphics card set to sync to vertical blank?
+  - Are you running other processes on your computer?
+
+25.1278 	DEPRECATION 	Couldn't find image 20230602_185348.jpg; check path? (tried: C:\Users\elnaz\Desktop\stroop\data\20230602_185348.jpg)
+25.2736 	EXP 	window1: mouseVisible = True
