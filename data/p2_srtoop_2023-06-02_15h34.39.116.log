@@ -1,0 +1,130 @@
+17.5950 	WARNING 	User requested fullscreen with size [1024  768], but screen is actually [1366, 768]. Using actual size
+19.9325 	WARNING 	Couldn't measure a consistent frame rate!
+  - Is your graphics card set to sync to vertical blank?
+  - Are you running other processes on your computer?
+
+19.9328 	EXP 	Created window1 = Window(allowGUI=True, allowStencil=False, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x00000291FF456A00>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x00000291FF4569A0>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0, 0, 0]), colorSpace='rgb', depthBits=8, fullscr=<method-wrapper '__getattribute__' of attributeSetter object at 0x00000291FF4566D0>, gamma=None, gammaErrorPolicy='raise', lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x00000291810A4A30>, multiSample=False, name='window1', numSamples=2, pos=(0, 0), screen=0, size=array([1366,  768]), stencilBits=0, stereo=False, units='height', useFBO=True, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+19.9329 	EXP 	window1: mouseVisible = True
+19.9329 	EXP 	window1: backgroundImage = ''
+19.9330 	EXP 	window1: backgroundFit = 'none'
+19.9331 	EXP 	window1: mouseVisible = False
+19.9331 	EXP 	window1: Attempting to measure frame rate of screen (0) ...
+19.9331 	EXP 	window1: recordFrameIntervals = False
+20.0992 	EXP 	window1: recordFrameIntervals = True
+20.1323 	WARNING 	t of last frame was 20.27ms (=1/49)
+20.1824 	WARNING 	t of last frame was 20.41ms (=1/49)
+20.2323 	WARNING 	t of last frame was 20.28ms (=1/49)
+20.2823 	WARNING 	t of last frame was 20.28ms (=1/49)
+20.3324 	WARNING 	Multiple dropped frames have occurred - I'll stop bothering you about them!
+21.7624 	WARNING 	Couldn't measure a consistent frame rate!
+  - Is your graphics card set to sync to vertical blank?
+  - Are you running other processes on your computer?
+
+25.3540 	EXP 	Created welcome_message = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, flipHoriz=False, flipVert=False, font='Tahoma', fontFiles=[], height=0.10000000000000002, italic=False, languageStyle='Arabic', name='welcome_message', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+25.6403 	EXP 	Created flower = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, flipHoriz=False, flipVert=False, image='C:/Users/elnaz/Desktop/stroop/flower.jpg', interpolate=True, mask=None, maskParams=None, name='flower', opacity=1.0, ori=0.0, pos=array([0., 0.]), size=array([1., 1.]), texRes=128.0, units='height', win=Window(...))
+86.1707 	DATA 	Keypress: space
+87.2205 	DATA 	Keypress: return
+87.4205 	DATA 	Keypress: return
+88.9876 	DATA 	Mouse: Left button down, pos=(920,359)
+89.1880 	DATA 	Mouse:  Left button up, pos=(919,360)
+89.1884 	DATA 	Mouse: Left button down, pos=(919,360)
+89.1890 	DATA 	Mouse:  Left button up, pos=(919,360)
+89.6375 	DATA 	Keypress: space
+89.8375 	DATA 	Keypress: space
+90.1708 	DATA 	Keypress: return
+90.3710 	DATA 	Keypress: return
+90.5365 	DATA 	Keypress: return
+92.5041 	DATA 	Keypress: lwindows
+95.6288 	DATA 	Mouse: Left button down, pos=(843,284)
+95.8235 	DATA 	Mouse:  Left button up, pos=(843,284)
+96.1045 	DATA 	Mouse: Left button down, pos=(843,284)
+96.2913 	DATA 	Mouse:  Left button up, pos=(843,284)
+96.2928 	DATA 	Mouse: Left button down, pos=(843,284)
+96.2939 	DATA 	Mouse:  Left button up, pos=(843,284)
+96.9217 	DATA 	Keypress: lwindows
+99.0131 	DATA 	Mouse: Left button down, pos=(756,565)
+99.1934 	DATA 	Mouse:  Left button up, pos=(756,565)
+99.1944 	DATA 	Mouse: Left button down, pos=(756,565)
+99.1955 	DATA 	Mouse:  Left button up, pos=(756,565)
+200.4606 	DATA 	Keypress: space
+200.6603 	DATA 	Keypress: space
+200.7902 	DATA 	Keypress: space
+205.3106 	DATA 	Keypress: lwindows
+205.6956 	DATA 	Keypress: lwindows
+205.7810 	DATA 	Keypress: lwindows
+205.9677 	DATA 	Keypress: lwindows
+206.1157 	DATA 	Keypress: lwindows
+209.5085 	DATA 	Keypress: lshift
+212.3283 	DATA 	Keypress: rctrl
+212.6278 	DATA 	Keypress: lwindows
+214.2086 	DATA 	Keypress: lshift
+214.3777 	DATA 	Keypress: rctrl
+214.4947 	DATA 	Keypress: lwindows
+216.0279 	DATA 	Keypress: lshift
+216.2077 	DATA 	Keypress: rctrl
+216.3279 	DATA 	Keypress: lwindows
+217.5086 	DATA 	Keypress: lctrl
+217.5782 	DATA 	Keypress: apostrophe
+217.5784 	DATA 	Keypress: lshift
+217.7448 	DATA 	Keypress: return
+217.8449 	DATA 	Keypress: lshift
+217.9280 	DATA 	Keypress: bracketright
+218.6588 	DATA 	Keypress: y
+218.6590 	DATA 	Keypress: b
+218.6781 	DATA 	Keypress: 5
+218.6784 	DATA 	Keypress: f7
+218.6785 	DATA 	Keypress: 4
+218.6948 	DATA 	Keypress: n
+218.7088 	DATA 	Keypress: g
+219.0090 	DATA 	Keypress: 7
+219.0450 	DATA 	Keypress: u
+219.0463 	DATA 	Keypress: f8
+219.0785 	DATA 	Keypress: i
+219.1284 	DATA 	Keypress: f9
+219.1448 	DATA 	Keypress: comma
+219.1585 	DATA 	Keypress: f3
+219.1783 	DATA 	Keypress: 9
+219.1948 	DATA 	Keypress: o
+219.2085 	DATA 	Keypress: 1
+219.2281 	DATA 	Keypress: f10
+219.2283 	DATA 	Keypress: f2
+219.2451 	DATA 	Keypress: q
+219.2589 	DATA 	Keypress: period
+219.3085 	DATA 	Keypress: 0
+219.3282 	DATA 	Keypress: p
+219.3284 	DATA 	Keypress: f11
+219.3580 	DATA 	Keypress: lshift
+219.4079 	DATA 	Keypress: bracketleft
+219.4286 	DATA 	Keypress: f12
+219.4451 	DATA 	Keypress: minus
+219.5079 	DATA 	Keypress: equal
+219.5286 	DATA 	Keypress: pause
+219.5782 	DATA 	Keypress: tab
+219.5784 	DATA 	Keypress: 1
+219.5950 	DATA 	Keypress: backslash
+219.5954 	DATA 	Keypress: backspace
+219.6282 	DATA 	Keypress: equal
+220.7579 	DATA 	Keypress: h
+220.7782 	DATA 	Keypress: n
+220.9953 	DATA 	Keypress: b
+221.0287 	DATA 	Keypress: j
+221.0784 	DATA 	Keypress: space
+221.0954 	DATA 	Keypress: m
+221.1597 	DATA 	Keypress: k
+221.1974 	DATA 	Keypress: l
+221.2082 	DATA 	Keypress: f
+221.2471 	DATA 	Keypress: period
+221.2784 	DATA 	Keypress: d
+221.2788 	DATA 	Keypress: x
+221.2790 	DATA 	Keypress: semicolon
+221.3086 	DATA 	Keypress: slash
+221.3289 	DATA 	Keypress: s
+221.3295 	DATA 	Keypress: z
+221.3517 	DATA 	Keypress: apostrophe
+221.3791 	DATA 	Keypress: a
+221.3796 	DATA 	Keypress: lshift
+221.4284 	DATA 	Keypress: return
+221.4455 	DATA 	Keypress: capslock
+221.4960 	DATA 	Keypress: up
+222.9285 	DATA 	Keypress: escape
+223.6106 	EXP 	window1: mouseVisible = True
